@@ -26,7 +26,7 @@ async function createSampleCanvasImageFile(
     ctx.fillRect(40, 40, width - 80, 120);
     ctx.fillStyle = "#18181b";
     ctx.font = "bold 36px sans-serif";
-    ctx.fillText("IJM Sample Image", 70, 112);
+    ctx.fillText("Sample Image", 70, 112);
     ctx.fillStyle = "#ffffff";
     ctx.font = "22px sans-serif";
     ctx.fillText(`Original Size: ${width} × ${height} px`, 70, 240);

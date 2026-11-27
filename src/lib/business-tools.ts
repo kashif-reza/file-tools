@@ -603,7 +603,7 @@ export async function generateCommercialDocumentPdf(
 
   // Subtle Privacy / Generator Footer
   page.drawText(
-    "Generated locally in browser via IJM — Estimated figures; verify tax & payment details before remittance.",
+    "Generated locally in browser — Estimated figures; verify tax & payment details before remittance.",
     {
       x: margin,
       y: 28,

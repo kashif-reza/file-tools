@@ -1,4 +1,4 @@
-﻿import { Download } from "lucide-react";
+import { Download } from "lucide-react";
 
 import { useEffect, useState } from "react";
 
@@ -10,7 +10,7 @@ import { downloadBlob } from "@/lib/file-utils";
 
 export function FaviconGeneratorWorkspace() {
   const [files, setFiles] = useState<File[]>([]);
-  const [badgeText, setBadgeText] = useState("IJM");
+  const [badgeText, setBadgeText] = useState("APP");
   const [bgColor, setBgColor] = useState("#D6F538");
   const [textColor, setTextColor] = useState("#111111");
   const [previews, setPreviews] = useState<{ size: number; dataUrl: string }[]>([]);

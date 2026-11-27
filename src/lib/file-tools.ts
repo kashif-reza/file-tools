@@ -559,12 +559,12 @@ export async function buildPdfFromEncodedImages(
 }
 
 export async function generateSamplePdfBytes(
-  title = "IJM Sample Document",
+  title = "Sample Document",
   pageCount = 3,
 ): Promise<Uint8Array> {
   const doc = await PDFDocument.create();
   doc.setTitle(title);
-  doc.setAuthor("IJM Local Generator");
+  doc.setAuthor("Local Generator");
 
   for (let i = 1; i <= pageCount; i++) {
     const page = doc.addPage([595.28, 841.89]);
@@ -574,7 +574,7 @@ export async function generateSamplePdfBytes(
       size: 18,
     });
     page.drawText(
-      "Processed locally in your browser by IJM. No files are uploaded to any server.",
+      "Processed locally in your browser. No files are uploaded to any server.",
       {
         x: 50,
         y: 725,

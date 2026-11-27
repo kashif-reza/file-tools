@@ -55,7 +55,7 @@ async function createSampleGraphicFile(
 
     ctx.fillStyle = "#111113";
     ctx.font = "bold 36px sans-serif";
-    ctx.fillText("IJM Studio Sample", 76, 118);
+    ctx.fillText("Studio Sample", 76, 118);
     ctx.font = "20px monospace";
     ctx.fillText(`${width} × ${height} px • RGB Test Card`, 76, 156);
   }
